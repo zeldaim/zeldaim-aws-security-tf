@@ -1,7 +1,6 @@
 # aws-security-tf
 
 AWS 보안 서비스를 코드로 만드는 Terraform 실습 (WAFv2 · GuardDuty · CloudTrail · Route 53 Resolver DNS Firewall).
-메가존클라우드 보안 관제 운영 직무(Terraform 으로 관리하는 AWS 보안 구성)를 겨냥한 포트폴리오 조각이다.
 
 ## 무엇을 만드나 (23개 리소스)
 | 파일 | 내용 |
